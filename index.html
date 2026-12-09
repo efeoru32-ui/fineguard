@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FineGuard – Ücretsiz indir</title>
+<meta name="description" content="Dolandırıcı mesaj, QR ve linkleri açmadan yakala. Casus yazılım bul. Sahte uyarı yok.">
+<meta name="theme-color" content="#1f5eff">
+<meta property="og:title" content="FineGuard – Antivirüs & Güvenlik">
+<meta property="og:description" content="Dolandırıcı mesaj, QR ve linkleri açmadan yakala. Testçilere Elite hediye!">
+<meta property="og:image" content="https://efeoru32-ui.github.io/fineguard/icon.png">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root{--blue:#1f5eff;--blue2:#5b8cff;--ink:#0f172a;--mute:#5f6b7a;--line:#e3e8ef;--bg:#f4f6fa;--green:#12a150}
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+  a{color:inherit}
+  .wrap{max-width:520px;margin:0 auto;padding:0 18px}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;color:#fff;text-align:center;
+        background:radial-gradient(120% 80% at 50% 0%,#4f86ff 0%,#1f5eff 45%,#1441c9 100%);
+        padding:44px 0 92px}
+  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
+  .hero::before{width:340px;height:340px;top:-120px;left:-140px}
+  .hero::after{width:260px;height:260px;bottom:-110px;right:-90px}
+  .logo{position:relative;width:104px;height:104px;border-radius:26px;box-shadow:0 14px 34px rgba(4,22,80,.35);animation:pop .6s ease-out both}
+  .hero h1{position:relative;margin:16px 0 4px;font-size:34px;letter-spacing:-.5px}
+  .hero .tag{position:relative;margin:0 auto;max-width:330px;font-size:17px;opacity:.93}
+  .pill{position:relative;display:inline-flex;gap:6px;align-items:center;margin-top:16px;padding:7px 14px;border-radius:999px;
+        background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);font-size:14px;font-weight:600}
+  @keyframes pop{from{transform:scale(.8);opacity:0}to{transform:none;opacity:1}}
+
+  /* steps card */
+  .card{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 30px rgba(15,23,42,.08)}
+  .steps{position:relative;margin-top:-64px;padding:20px}
+  .steps h2{margin:0 0 4px;font-size:20px}
+  .steps .lead{margin:0 0 16px;color:var(--mute);font-size:15px}
+  .step{display:flex;gap:14px;align-items:flex-start;padding:14px 0}
+  .step+.step{border-top:1px dashed var(--line)}
+  .num{flex:none;width:34px;height:34px;border-radius:50%;background:#eaf0ff;color:var(--blue);font-weight:800;display:flex;align-items:center;justify-content:center}
+  .step .t{font-weight:700;font-size:17px}
+  .step .d{margin:2px 0 12px;color:var(--mute);font-size:14.5px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;font-size:16px;
+       padding:14px;border-radius:14px;color:#fff;background:var(--blue);box-shadow:0 6px 16px rgba(31,94,255,.28);transition:transform .1s}
+  .btn:active{transform:scale(.98)}
+  .btn.play{background:var(--green);box-shadow:0 6px 16px rgba(18,161,80,.28)}
+  .btn svg{width:20px;height:20px}
+  .note{margin:14px 0 0;padding:10px 12px;border-radius:12px;background:#fff8e8;border:1px solid #ffe3a6;font-size:13.5px;color:#6b4e00}
+
+  /* features */
+  h3.sec{margin:34px 4px 12px;font-size:20px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .f{padding:16px;border-radius:18px;background:#fff;border:1px solid var(--line)}
+  .ic{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+  .ic svg{width:24px;height:24px}
+  .f b{display:block;font-size:15.5px}
+  .f span{display:block;color:var(--mute);font-size:13.5px;margin-top:2px}
+
+  /* trust */
+  .trust{margin-top:12px;padding:16px 18px}
+  .trust li{list-style:none;display:flex;gap:10px;align-items:flex-start;padding:6px 0;font-size:15px}
+  .trust ul{margin:0;padding:0}
+  .ok{flex:none;width:22px;height:22px;border-radius:50%;background:#e6f7ee;color:var(--green);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;margin-top:1px}
+
+  /* faq */
+  details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;gap:10px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--blue);font-size:20px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{margin:8px 0 0;color:var(--mute);font-size:14.5px}
+
+  .cta2{margin:26px 0 0}
+  .en{margin:30px 4px 0;color:var(--mute);font-size:13.5px}
+  footer{text-align:center;margin:28px 0 40px;font-size:13px;color:#8a94a3}
+  footer a{color:#5f6b7a}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="icon.png" alt="FineGuard">
+    <h1>FineGuard</h1>
+    <p class="tag">Dolandırıcı mesaj, QR ve linkleri <b>açmadan</b> yakala. Casus yazılımı bul.</p>
+    <div class="pill">🎁 Testçilere Elite ücretsiz</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card steps" id="indir">
+    <h2>2 adımda indir</h2>
+    <p class="lead">Telefonundaki Play Store hesabıyla yap, 1 dakika sürer.</p>
+
+    <div class="step">
+      <div class="num">1</div>
+      <div style="flex:1">
+        <div class="t">Test grubuna katıl</div>
+        <p class="d">Açılan sayfada <b>“Gruba katıl”</b>a dokun. Ücretsiz, sana e-posta gelmez.</p>
+        <a class="btn" href="https://groups.google.com/g/warguard-testers">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+          Gruba katıl
+        </a>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">2</div>
+      <div style="flex:1">
+        <div class="t">Testçi ol ve indir</div>
+        <p class="d"><b>“Testçi ol”</b>a dokun, sonra Play Store'dan <b>Yükle</b>.</p>
+        <a class="btn play" href="https://play.google.com/apps/testing/com.vibestudio.warguard">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.9-9.2c.5-.3.5-1.1 0-1.4L5.2 2.1C4.7 1.8 4 2.2 4 2.8z"/></svg>
+          Testçi ol &amp; indir
+        </a>
+      </div>
+    </div>
+
+    <p class="note">Play “uygulama bulunamadı” derse 2–3 dakika bekleyip 2. adımı tekrar aç. Gruba ve Play'e <b>aynı Google hesabıyla</b> girmelisin.</p>
+  </section>
+
+  <h3 class="sec">Neler yapıyor?</h3>
+  <div class="grid">
+    <div class="f">
+      <div class="ic" style="background:#eaf0ff;color:#1f5eff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <b>Güvenlik taraması</b><span>Casus ve dolandırıcı uygulamaları bulur</span>
+    </div>
+    <div class="f">
+      <div class="ic" style="background:#fff1e6;color:#e46c00"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M12 7v4M12 14h.01"/></svg></div>
+      <b>Mesaj kontrolü</b><span>Sahte kargo, e-Devlet, banka SMS'leri</span>
+    </div>
+    <div class="f">
+      <div class="ic" style="background:#f1ecff;color:#7a3cf0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v.01M14 21h3M21 17v4h-1"/></svg></div>
+      <b>QR kontrol</b><span>Sahte QR etiketlerini açmadan yakalar</span>
+    </div>
+    <div class="f">
+      <div class="ic" style="background:#e6f7ee;color:#12a150"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
+      <b>Link kontrolü</b><span>Tuzak linkleri tıklamadan önce gör</span>
+    </div>
+    <div class="f">
+      <div class="ic" style="background:#ffeaea;color:#e0342f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M15 13l-4 4M11 13l4 4"/></svg></div>
+      <b>Pop-up kontrolü</b><span>Ekranı kaplayan reklamın kaynağını bul</span>
+    </div>
+    <div class="f">
+      <div class="ic" style="background:#e7f6fb;color:#0b8db5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+      <b>Hızlandırıcı</b><span>RAM'i boşalt, yer aç, ne kadar açıldığını gör</span>
+    </div>
+  </div>
+
+  <section class="card trust">
+    <ul>
+      <li><span class="ok">✓</span><span><b>Sahte “virüs bulundu” uyarısı yok.</b> Sadece gerçek riskleri gösterir.</span></li>
+      <li><span class="ok">✓</span><span><b>Hesap açman gerekmez.</b> Tarama telefonunda yapılır.</span></li>
+      <li><span class="ok">✓</span><span><b>Testçilere Elite hediye:</b> reklamsız, tüm özellikler açık.</span></li>
+    </ul>
+  </section>
+
+  <h3 class="sec">Sık sorulanlar</h3>
+  <details>
+    <summary>Neden önce gruba katılıyorum?</summary>
+    <p>FineGuard şu an Google Play'de test aşamasında. Google, testçilerin bir gruptan gelmesini istiyor. Gruba katılınca uygulama Play Store'da sana açılıyor.</p>
+  </details>
+  <details>
+    <summary>Ücretli mi?</summary>
+    <p>Hayır. İndirmek ücretsiz ve testçilere Elite (reklamsız, tüm özellikler) hediye.</p>
+  </details>
+  <details>
+    <summary>iPhone'da çalışır mı?</summary>
+    <p>Şimdilik sadece Android.</p>
+  </details>
+  <details>
+    <summary>Play “uygulama bulunamadı” diyor</summary>
+    <p>Gruba katıldıktan sonra birkaç dakika bekle. Gruba ve Play Store'a aynı Google hesabıyla girdiğinden emin ol, sonra 2. adımı tekrar aç.</p>
+  </details>
+
+  <div class="cta2"><a class="btn" href="#indir">Hemen indir</a></div>
+
+  <p class="en"><b>English:</b> 1) Tap “Join group” with your Google account. 2) Tap “Become a tester” with the same account and install from Play. Testers get FineGuard Elite for free.</p>
+
+  <footer>FineGuard · <a href="https://efeoru32-ui.github.io/warguard-gizlilik/">Gizlilik / Privacy</a></footer>
+</main>
+</body>
+</html>
